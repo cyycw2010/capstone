@@ -2,12 +2,14 @@
 <html >
 <head>
     <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Medical Diagnosis Project</title>
     <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 <body>  
     <h1>Medical Diagnosis Sim</h1>
-    <button id="startCase">Start Case</button>
+    <button id="startCase" class="btn btn-primary">Start Case</button>
     <p id="PatientOverview">Patient Overview will show here.
         Press 'Start Case' to begin</p>
     <p id="PatientHistory">Patient History will appear here</p>
@@ -15,14 +17,21 @@
     <p id="BloodTestResult">Results of Blood Test will show here</p>
     <button id="BloodTest">Order Blood Test</button>
     <h2>What is your diagnosis?</h2>
-    <input id="diagnosisGuess" list="diseases" placeholder="Enter a disease">
-    <datalist id="diseases">
-        <option value="Ebola"><option value="Dengue fever"><option value="Influenza">
-        <option value="Malaria"><option value="Typhoid fever">
-    </datalist>
-    <button id="Guess">Submit Guess</button>
+    <div class="input-group">
+        <input id="diagnosisGuess" class = "form-control-md" list="diseases" placeholder="Enter a disease">
+        <datalist id="diseases">
+            <option value="Ebola"><option value="Dengue fever"><option value="Influenza">
+            <option value="Malaria"><option value="Typhoid fever">
+        </datalist>
+        <div class="input-group-append">
+            <button id="Guess" class="btn btn-success">Submit Guess</button>
+        </div>
+    </div>
     <p id="guessResult">Enter your guess to see result</p>
-    <button id="NewCase">Click to Reset to a New Case</button>
+    <button id="NewCase" class="btn btn-danger">Click to Reset to a New Case</button>
     <script src="project.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+crossorigin="anonymous"></script>
 </body>
 </html>
