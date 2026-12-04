@@ -77,6 +77,7 @@ gethints.addEventListener("click", function(){
 bloodTest.after(hintsResult);
 hintsResult.after(gethints);
 
+/*
 const diseaseContainer = document.createElement("div");
 
 const diseaseButton = document.createElement("button");
@@ -93,6 +94,7 @@ diseaseContainer.appendChild(diseaseText);
 diseaseContainer.style.marginLeft = "500px";
 
 startCase.after(diseaseContainer);
+*/
 
 const guessInput = document.getElementById("diagnosisGuess");
 const submitGuess = document.getElementById("Guess");
@@ -101,7 +103,7 @@ const guessResult = document.getElementById("guessResult");
 submitGuess.addEventListener("click", function() {
     if (guessInput.value.trim().toLowerCase() === currentCase.disease.toLowerCase()) {
         guessResult.textContent = "Correct diagnosis!";
-        diseaseContainer.style.display = "inline-block";
+        //diseaseContainer.style.display = "inline-block";
     } 
     else {
         guessResult.textContent = "Incorrect. Try again!";
@@ -109,9 +111,11 @@ submitGuess.addEventListener("click", function() {
     }
 });
 
+/*
 diseaseButton.addEventListener("click", function(){
     diseaseText.innerHTML = currentCase.diseaseDescription;
 });
+*/
 
 const reset = document.getElementById("NewCase");
 reset.addEventListener("click", function(){
