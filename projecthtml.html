@@ -8,7 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 <body> 
-    <div class="card w-50"> 
+    <div class="card mx-auto w-100"> 
         <div class="card-body">
             <h1>Medical Diagnosis Simulator</h1>
             <button id="startCase" class="btn btn-primary w-25">Start Case</button>
@@ -22,22 +22,22 @@
             <div class="card mt-2">
                 <div class="card-body p-2">
                     <h5 class="card-title">Patient History</h5>
-                    <p id="PatientHistory" class="card-text">Patient History will appear here</p>
+                    <p id="PatientHistory" class="card-text mb-2">Patient History will appear here</p>
                     <button id="GetHistory" class="btn btn-dark w-50">Get Patient History</button>
                 </div>
             </div>
             <div class="card mt-2">
                 <div class="card-body p-2">
                     <h5 class="card-title">Blood Tests and Hints</h5>
-                    <p id="BloodTestResult" class="card-text">Results of Blood Test will show here</p>
-                    <button id="BloodTest"class="btn btn-dark w-25">Order Blood Test</button>
+                    <p id="BloodTestResult" class="card-text mb-2">Results of Blood Test will show here</p>
+                    <button id="BloodTest"class="btn btn-dark w-50 mb-2">Order Blood Test</button>
                 </div>
             </div>
             <div class="card mt-2 mb-2">
                 <div class="card-body p-2">
                     <h4 class="card-title">What is your diagnosis?</h4>
                     <div class="input-group">
-                        <input id="diagnosisGuess" class = "form-control-md" list="diseases" placeholder="Enter a disease">
+                        <input id="diagnosisGuess" class = "form-control mb-2" list="diseases" placeholder="Enter a disease">
                         <datalist id="diseases">
                             <option value="Ebola"><option value="Dengue fever"><option value="Influenza">
                             <option value="Malaria"><option value="Typhoid fever">
@@ -46,7 +46,7 @@
                             <button id="Guess" class="btn btn-success">Submit Guess</button>
                         </div>
                     </div>
-                    <p id="guessResult">Enter your guess to see result</p>
+                    <p id="guessResult" class="mb-2">Enter your guess to see result</p>
                 </div>
             </div>
             <button id="NewCase" class="btn btn-danger w-50">Click to Reset to a New Case</button>

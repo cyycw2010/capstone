@@ -68,6 +68,7 @@ bloodTest.addEventListener("click", function(){
 
 const hintsResult = document.createElement('p');
 const gethints = document.createElement('button');
+hintsResult.classList.add("mb-2");
 gethints.classList.add("btn", "btn-dark", "w-25");
 gethints.textContent = "Get extra hints";
 hintsResult.textContent = "Hints will show here";
