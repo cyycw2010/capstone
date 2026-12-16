@@ -1,7 +1,7 @@
 let case1 = {description: `A 21 year old patient is presented to the 
     ER with fever, aches, and pains, as well as diarrhea and vomiting.`,
     disease: "Ebola", tests: {history: `Patient has been to Congo on 
-        a volunteer program helping poverty-stricken communities<br>
+        a volunteer program helping poverty-stricken communities
         and returned to the United States two weeks ago.`,
     bloodtest: {
             "White Blood Cell": "2,800/µL",
@@ -66,17 +66,11 @@ bloodTest.addEventListener("click", function(){
     bloodTestResult.innerHTML = showTest(currentCase.tests.bloodtest);
 });
 
-const hintsResult = document.createElement('p');
-const gethints = document.createElement('button');
-hintsResult.classList.add("mb-2");
-gethints.classList.add("btn", "btn-dark", "w-25");
-gethints.textContent = "Get extra hints";
-hintsResult.textContent = "Hints will show here";
+const hintsResult = document.getElementById('hintsResults');
+const gethints = document.getElementById('gethints');
 gethints.addEventListener("click", function(){
     hintsResult.innerHTML = currentCase.tests.hints;
 });
-bloodTest.after(hintsResult);
-hintsResult.after(gethints);
 
 /*
 const diseaseContainer = document.createElement("div");
