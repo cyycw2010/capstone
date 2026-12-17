@@ -46,8 +46,11 @@
                     <div class="input-group">
                         <input id="diagnosisGuess" class = "form-control mb-2" list="diseases" placeholder="Enter a disease">
                         <datalist id="diseases">
-                            <option value="Ebola"><option value="Dengue fever"><option value="Influenza">
-                            <option value="Malaria"><option value="Typhoid fever">
+                            <option value="Ebola">Ebola</option>
+                            <option value="Dengue fever">Dengue Fever</option>
+                            <option value="Influenza">Influenza</option>
+                            <option value="Malaria">Malaria</option>
+                            <option value="Typhoid fever">Typhoid Fever</option>
                         </datalist>
                         <div class="input-group-append">
                             <button id="Guess" class="btn btn-success">Submit Guess</button>
@@ -65,6 +68,7 @@ integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8
 crossorigin="anonymous"></script>
 </body>
 </html>-->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -180,7 +184,8 @@ crossorigin="anonymous"></script>
                         <input id="diagnosisGuess"
                                class="form-control"
                                list="diseases"
-                               placeholder="Enter a disease">
+                               type="text"
+                               placeholder="Enter a disease"/>
                         <datalist id="diseases">
                             <option value="Ebola">
                             <option value="Dengue fever">
@@ -190,7 +195,7 @@ crossorigin="anonymous"></script>
                         </datalist>
                     </div>
                     <div class="col-auto">
-                        <button id="Guess" class="btn btn-success">Submit Diagnosis</button>
+                        <button id="guess" class="btn btn-success">Submit Diagnosis</button>
                     </div>
                 </div>
                 <p id="guessResult" class="mt-3 mb-0">Your result will appear here.</p>

@@ -66,12 +66,6 @@ bloodTest.addEventListener("click", function(){
     bloodTestResult.innerHTML = showTest(currentCase.tests.bloodtest);
 });
 
-const hintsResult = document.getElementById('hintsResults');
-const gethints = document.getElementById('gethints');
-gethints.addEventListener("click", function(){
-    hintsResult.innerHTML = currentCase.tests.hints;
-});
-
 /*
 const diseaseContainer = document.createElement("div");
 
@@ -91,13 +85,13 @@ diseaseContainer.style.marginLeft = "500px";
 startCase.after(diseaseContainer);
 */
 
-const guessInput = document.getElementById("diagnosisGuess");
-const submitGuess = document.getElementById("Guess");
+const submitGuess = document.getElementById("guess");
 const guessResult = document.getElementById("guessResult");
 
-submitGuess.addEventListener("click", function() {
+submitGuess.addEventListener("click", function(){
+    let guessInput = document.getElementById("diagnosisGuess");
     if (guessInput.value.trim().toLowerCase() === currentCase.disease.toLowerCase()) {
-        guessResult.textContent = "Correct diagnosis!";
+        document.getElementById("guessResult").textContent = "Correct diagnosis!";
         //diseaseContainer.style.display = "inline-block";
     } 
     else {
@@ -124,4 +118,3 @@ reset.addEventListener("click", function(){
     diseaseText.innerHTML = `Disease description will appear here`;
     diseaseContainer.style.display = "none";
 });
-  
