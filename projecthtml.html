@@ -1,74 +1,3 @@
-<!--<!DOCTYPE html>
-<html >
-<head>
-    <meta charset = "UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Medical Diagnosis Project</title>
-    <link rel="icon" type="image/png" href="logo.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-</head>
-<body> 
-    <div class="card mx-auto w-100"> 
-        <div class="card-body">
-            <h1>Medical Diagnosis Simulator</h1>
-            <button id="startCase" class="btn btn-primary w-25">Start Case</button>
-            <div class="card mt-3">
-                <div class="card-body p-2">
-                    <h5 class="card-title">Patient Overview</h5>
-                    <p id="PatientOverview" class="card-text">Patient Overview will show here.
-                        Press 'Start Case' to begin</p>
-                </div>
-            </div>
-            <div class="card mt-2">
-                <div class="card-body p-2">
-                    <h5 class="card-title">Patient History</h5>
-                    <p id="PatientHistory" class="card-text mb-2">Patient History will appear here</p>
-                    <button id="GetHistory" class="btn btn-dark w-50">Get Patient History</button>
-                </div>
-            </div>
-            <div class="card mt-2">
-                <div class="card-body p-2">
-                    <h5 class="card-title">Blood Tests</h5>
-                    <p id="BloodTestResult" class="card-text mb-2">Results of Blood Test will show here</p>
-                    <button id="BloodTest"class="btn btn-dark w-50 mb-2">Order Blood Test</button>
-                </div>
-            </div>
-            <div class="card mt-2">
-                <div class="card-body p-2">
-                    <h5 class="card-title">Hints</h5>
-                    <p id="hintsResults" class="card-text mb-2">Hints will show here</p>
-                    <button id="gethints" class="btn btn-dark w-50 mb-2">Get extra hints</button>
-                </div>
-            </div>
-            <div class="card mt-2 mb-2">
-                <div class="card-body p-2">
-                    <h4 class="card-title">What is your diagnosis?</h4>
-                    <div class="input-group">
-                        <input id="diagnosisGuess" class = "form-control mb-2" list="diseases" placeholder="Enter a disease">
-                        <datalist id="diseases">
-                            <option value="Ebola">Ebola</option>
-                            <option value="Dengue fever">Dengue Fever</option>
-                            <option value="Influenza">Influenza</option>
-                            <option value="Malaria">Malaria</option>
-                            <option value="Typhoid fever">Typhoid Fever</option>
-                        </datalist>
-                        <div class="input-group-append">
-                            <button id="Guess" class="btn btn-success">Submit Guess</button>
-                        </div>
-                    </div>
-                    <p id="guessResult" class="mb-2">Enter your guess to see result</p>
-                </div>
-            </div>
-            <button id="NewCase" class="btn btn-danger w-50">Click to Reset to a New Case</button>
-        </div>
-    </div>
-    <script src="project.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-crossorigin="anonymous"></script>
-</body>
-</html>-->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,7 +28,7 @@ crossorigin="anonymous"></script>
                 Patient Overview
             </div>
             <div class="card-body">
-                <p id="PatientOverview" class="mb-0">Patient information will appear here. Press Start Case to begin.</p>
+                <p id="PatientOverview" class="mb-0">Patient Overview will show here. Press 'Start Case' to begin.</p>
             </div>
         </div>
         <h2 class="h4 fw-bold mb-3">Investigations</h2>
@@ -213,9 +142,9 @@ crossorigin="anonymous"></script>
                 <div class="modal-body">
                     <p id="diseaseDescription"></p>
                 </div>
-<!--                <div class="modal-footer">
+                <div class="modal-footer">
                     <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
-                </div>-->
+                </div>
             </div>
         </div>
     </div>

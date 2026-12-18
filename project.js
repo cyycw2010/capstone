@@ -19,10 +19,10 @@ let case1 = {description: `A 21 year old patient is presented to the
     hints:`High AST and ALT levels indicate liver damage.<br>
            Patient has recently been to Africa.<br>
            EBOV NP rRT-PCR stands for Ebola real-time reverse
-           transcription PCR.`,
+           transcription PCR.`},
     diseaseDescription: `Ebola is a rare but serious disease 
     caused by Ebola virus. It can cause fever, fatigue, 
-    gastrointestinal symptoms, and other complications`}
+    gastrointestinal symptoms, and other complications.`
 };
 let case2 = {description: `A 44 year old patient presents to the ER with
     fever, chills, headaches, nausea, and decreased apetite.`, 
@@ -69,7 +69,6 @@ bloodTest.addEventListener("click", function(){
 const diseaseButton = document.getElementById("diseaseButton");
 
 const submitGuess = document.getElementById("guess");
-const guessResult = document.getElementById("guessResult");
 
 submitGuess.addEventListener("click", function(){
     let guessInput = document.getElementById("diagnosisGuess");
@@ -86,7 +85,6 @@ submitGuess.addEventListener("click", function(){
 diseaseButton.addEventListener("click", function(){
     document.getElementById("diseaseTitle").textContent =currentCase.disease;
     document.getElementById("diseaseDescription").textContent =currentCase.diseaseDescription;
-    alert("This Works!");
     const modal = new bootstrap.Modal(document.getElementById("diseaseModal"));
     modal.show();
 });
@@ -97,9 +95,7 @@ reset.addEventListener("click", function(){
     Patient Overview will show here. Press 'Start Case' to begin`
     historyResult.innerHTML = "Patient History will appear here";
     bloodTestResult.innerHTML = "Results of the Blood Test will show here";
-    hintsResult.innerHTML = "Hints will show here";
-    guessInput.value = "";
-    guessResult.textContent = "Enter your guess to see result";
-    diseaseText.innerHTML = `Disease description will appear here`;
-    diseaseContainer.style.display = "none";
+    document.getElementById("diagnosisGuess").value = "";
+    document.getElementById("guessResult").textContent = "Results will show here";
+    diseaseButton.style.display = "none";
 });
