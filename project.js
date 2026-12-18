@@ -66,7 +66,7 @@ bloodTest.addEventListener("click", function(){
     bloodTestResult.innerHTML = showTest(currentCase.tests.bloodtest);
 });
 
-diseaseButton = document.getElementById("diseaseButton");
+const diseaseButton = document.getElementById("diseaseButton");
 
 const submitGuess = document.getElementById("guess");
 const guessResult = document.getElementById("guessResult");
@@ -83,11 +83,13 @@ submitGuess.addEventListener("click", function(){
     }
 });
 
-/*
 diseaseButton.addEventListener("click", function(){
-    diseaseText.innerHTML = currentCase.diseaseDescription;
+    document.getElementById("diseaseTitle").textContent =currentCase.disease;
+    document.getElementById("diseaseDescription").textContent =currentCase.diseaseDescription;
+    alert("This Works!");
+    const modal = new bootstrap.Modal(document.getElementById("diseaseModal"));
+    modal.show();
 });
-*/
 
 const reset = document.getElementById("NewCase");
 reset.addEventListener("click", function(){
