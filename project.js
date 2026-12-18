@@ -3,6 +3,7 @@ let case1 = {description: `A 21 year old patient is presented to the
     disease: "Ebola", tests: {history: `Patient has been to Congo on 
         a volunteer program helping poverty-stricken communities
         and returned to the United States two weeks ago.`,
+    physicaltests:{},
     bloodtest: {
             "White Blood Cell": "2,800/µL",
             "Platelets": "85,000/µL",
@@ -13,13 +14,9 @@ let case1 = {description: `A 21 year old patient is presented to the
             "ALT": "110 U/L",
             "Creatinine": "1.5 mg/dL",
             "Bilirubin":"1.8 mg/dL",
-            "CRP": "Elevated",
-            "EBOV NP rRT-PCR":"Positive"},
-    bloodculture:`No bacterial growth`,
-    hints:`High AST and ALT levels indicate liver damage.<br>
-           Patient has recently been to Africa.<br>
-           EBOV NP rRT-PCR stands for Ebola real-time reverse
-           transcription PCR.`},
+            "CRP": "Elevated"},
+    imagingtests: {},
+    specializedtests:`No bacterial growth`},
     diseaseDescription: `Ebola is a rare but serious disease 
     caused by Ebola virus. It can cause fever, fatigue, 
     gastrointestinal symptoms, and other complications.`
@@ -66,6 +63,24 @@ bloodTest.addEventListener("click", function(){
     bloodTestResult.innerHTML = showTest(currentCase.tests.bloodtest);
 });
 
+const physical = document.getElementById("PhysicalExam");
+const physicalresults = document.getElementById("PhysicalExamResult");
+physical.addEventListener("click", function(){
+    physicalresults.textContent = currentCase.tests.physicaltests;
+});
+
+const imaging = document.getElementById("ImagingTest");
+const imagingresults = document.getElementById("ImagingResult");
+imaging.addEventListener("click", function(){
+    imagingresults.innerHTML = currentCase.tests.imagingtests;
+});
+
+const getspecializedtests = document.getElementById("AdditionalTests");
+const specializedtestsresults = document.getElementById("AdditionalTestResult");
+getspecializedtests.addEventListener("click", function(){
+    specializedtestsresults.innerHTML = currentCase.tests.specializedtests;
+});
+
 const diseaseButton = document.getElementById("diseaseButton");
 
 const submitGuess = document.getElementById("guess");
@@ -77,7 +92,7 @@ submitGuess.addEventListener("click", function(){
         diseaseButton.style.display = "inline-block";
     } 
     else {
-        guessResult.textContent = "Incorrect. Try again!";
+        document.getElementById("guessResult").textContent = "Incorrect. Try again!";
         guessInput.value = "";
     }
 });
@@ -94,8 +109,11 @@ reset.addEventListener("click", function(){
     document.getElementById("PatientOverview").innerHTML = `
     Patient Overview will show here. Press 'Start Case' to begin`
     historyResult.innerHTML = "Patient History will appear here";
-    bloodTestResult.innerHTML = "Results of the Blood Test will show here";
+    bloodTestResult.innerHTML = "Results of the Blood Test will appear here";
+    physicalresults.innerHTML = "Examination results will appear here";
+    imagingresults.innerHTML = "Imaging results will appear here";
+    specializedtestsresults.innerHTML = "Specialzed test results will appear here";
     document.getElementById("diagnosisGuess").value = "";
-    document.getElementById("guessResult").textContent = "Results will show here";
+    document.getElementById("guessResult").textContent = "Results will appear here";
     diseaseButton.style.display = "none";
 });
